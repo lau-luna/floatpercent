@@ -7,8 +7,8 @@ Supports different monitors and resolutions.
 
 Comparison with other similar patches (credits to their ideas):
 
-* [center](../center/): offers floating and centering but not sizing.
-* [floatrules](../floatrules/): offers floating and sizing, but it has absolute positioning
+* [center](): offers floating and centering but not sizing.
+* [floatrules](): offers floating and sizing, but it has absolute positioning
 in pixels, so centering requires arithmetic with your resolution.
 
 As for now, this patch does not add the `floatborderpx` rule for custom
